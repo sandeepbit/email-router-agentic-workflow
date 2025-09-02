@@ -1,0 +1,12 @@
+# Environment Variables Template
+# Copy this file to .env and fill in your actual values
+
+# OpenAI API Configuration
+OPENAI_API_KEY=your_actual_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_MAX_TOKENS=1000
+OPENAI_BASE_URL=https://openai.vocareum.com/v1
+
+# Note: Replace 'your_actual_api_key_here' with your actual OpenAI API key
+# For Vocareum users, use a key starting with 'voc-'
+# For standard OpenAI users, use your regular OpenAI API key
